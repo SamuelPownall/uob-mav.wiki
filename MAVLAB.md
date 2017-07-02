@@ -1,5 +1,5 @@
 ## Summary
-MAVLAB is a suite of tools which will enable monitoring and control of MAVs from within the MATLAB environment. Communications are based on the MAVLINK protocol, ported to the MATLAB scripting language. The suite will consist of the following 4 components:
+MAVLAB is a suite of tools which enables monitoring and control of MAVs from within the MATLAB environment. Communications are based on the MAVLINK protocol, ported to the MATLAB scripting language. The suite will consist of the following 4 components:
 
 [Library Generator](https://github.com/SamuelPownall/uob-mav/wiki/MAVLAB-Library-Generator)
 
